@@ -1,0 +1,53 @@
+.appContainer{
+  display: flex;
+}
+
+.content{
+  width: 100%;
+}
+.sidebar{
+  min-height: 950px;
+}
+.postList{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.tag-btn{
+  padding: 2px 4px;
+  margin: 4px 8px; 
+  margin-bottom: 12px; 
+  background-color: #e0f2fe;
+  color: #0369a1;
+  padding: 4px 12px;
+  border-radius: 99px;
+  font-size: 12px;
+  font-weight: 600;
+
+}
+.card {
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  padding: 24px;
+  background: #fff;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px); /* Adds a nice interactive feel */
+}
+.reaction-section{
+  display: flex;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: space-around;
+    align-items: center;
+}
+.card-title{
+  font-size: 24px;
+  font-weight: 700;
+}
+.alert{
+  margin-top: 14px;
+}
